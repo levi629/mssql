@@ -1,0 +1,18 @@
+﻿@model lab3.Models.MovieCategory
+
+@{
+    ViewData["Title"] = "Delete Movie Category";
+}
+
+<h1>Delete Movie Category</h1>
+
+<h4>Are you sure you want to delete the category?</h4>
+<div>
+    <h4>@Model.CatName</h4>
+</div>
+
+<form asp-action="Delete" method="post">
+    <input type="hidden" asp-for="CatId" />  <!-- Hidden input for CatId -->
+    <input type="submit" value="Delete" class="btn btn-danger" />
+    <a asp-action="Index" class="btn btn-secondary">Cancel</a>  <!-- Cancel button -->
+</form>

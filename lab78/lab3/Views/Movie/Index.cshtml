@@ -1,0 +1,102 @@
+﻿@model IEnumerable<lab3.Models.Movie>
+
+@{
+    ViewData["Title"] = "Movies";
+    var searchQuery = ViewBag.SearchQuery as string;
+    var genreId = ViewBag.SelectedGenre as int?;
+    var minPoint = ViewBag.MinPoint as int?;
+    var maxPoint = ViewBag.MaxPoint as int?;
+    var currentSort = ViewBag.SortOrder as string;
+}
+
+<h1>Movies</h1>
+
+<p>
+    <a asp-action="Create" class="btn btn-success mb-3">Create New Movie</a>
+</p>
+
+<form method="get" asp-action="Index" class="mb-3">
+    <div class="row">
+        <div class="col-md-3">
+            <label for="searchQuery">Нэрээр хайх:</label>
+            <input type="text" id="searchQuery" name="searchQuery" class="form-control" value="@searchQuery" />
+        </div>
+        <div class="col-md-3">
+            <label for="genreId">Төрлөөр шүүх:</label>
+            <select id="genreId" name="genreId" class="form-control" asp-items="ViewBag.Genres">
+                <option value="">-- Бүгд --</option>
+            </select>
+        </div>
+        <div class="col-md-2">
+            <label for="minPoint">Min Point:</label>
+            <input type="number" id="minPoint" name="minPoint" class="form-control" value="@minPoint" />
+        </div>
+        <div class="col-md-2">
+            <label for="maxPoint">Max Point:</label>
+            <input type="number" id="maxPoint" name="maxPoint" class="form-control" value="@maxPoint" />
+        </div>
+        <div class="col-md-2 d-flex align-items-end">
+            <button type="submit" class="btn btn-primary w-100">Хайх</button>
+        </div>
+    </div>
+</form>
+
+<table class="table table-striped mt-3">
+    <thead>
+        <tr>
+            <th>
+                <a asp-action="Index"
+                   asp-route-searchQuery="@searchQuery"
+                   asp-route-genreId="@genreId"
+                   asp-route-minPoint="@minPoint"
+                   asp-route-maxPoint="@maxPoint"
+                   asp-route-sortOrder="name_asc">
+                    A–Z ↑
+                </a> |
+                <a asp-action="Index"
+                   asp-route-searchQuery="@searchQuery"
+                   asp-route-genreId="@genreId"
+                   asp-route-minPoint="@minPoint"
+                   asp-route-maxPoint="@maxPoint"
+                   asp-route-sortOrder="name_desc">
+                    Z–A ↓
+                </a>
+            </th>
+            <th>
+                <a asp-action="Index"
+                   asp-route-searchQuery="@searchQuery"
+                   asp-route-genreId="@genreId"
+                   asp-route-minPoint="@minPoint"
+                   asp-route-maxPoint="@maxPoint"
+                   asp-route-sortOrder="asc">
+                    ↑ Rating
+                </a> |
+                <a asp-action="Index"
+                   asp-route-searchQuery="@searchQuery"
+                   asp-route-genreId="@genreId"
+                   asp-route-minPoint="@minPoint"
+                   asp-route-maxPoint="@maxPoint"
+                   asp-route-sortOrder="desc">
+                    ↓
+                </a>
+            </th>
+            <th>Category</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Mname</td>
+                <td>@item.Mpoint</td>
+                <td>@item.MovieCategory?.CatName</td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@item.Mid">Edit</a> |
+                    <a asp-action="Details" asp-route-id="@item.Mid">Details</a> |
+                    <a asp-action="Delete" asp-route-id="@item.Mid">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

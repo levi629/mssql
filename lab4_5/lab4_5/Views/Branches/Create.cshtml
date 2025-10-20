@@ -1,0 +1,16 @@
+﻿@model lab4_5.Models.Branch
+
+@{
+    ViewData["Title"] = "Create Branch";
+}
+
+<h2>Create Branch</h2>
+
+<form asp-action="Create" method="post">
+    <div class="form-group">
+        <label>Name</label>
+        <input asp-for="Name" class="form-control" required />
+    </div>
+    <button type="submit" class="btn btn-success mt-2">Save</button>
+    <a asp-action="Index" class="btn btn-secondary mt-2">Back</a>
+</form>

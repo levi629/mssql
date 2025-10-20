@@ -1,0 +1,31 @@
+﻿@model List<lab4_5.Models.Branch>
+
+@{
+    ViewData["Title"] = "Branches";
+}
+
+<h2>Branches</h2>
+
+<a asp-action="Create" class="btn btn-primary">Add New Branch</a>
+<table class="table mt-3">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var branch in Model)
+        {
+            <tr>
+                <td>@branch.Id</td>
+                <td>@branch.Name</td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@branch.Id" class="btn btn-warning">Edit</a>
+                    <a asp-action="Delete" asp-route-id="@branch.Id" class="btn btn-danger">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

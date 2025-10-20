@@ -1,0 +1,47 @@
+﻿@model IEnumerable<lab11.Models.TClassroom>
+
+@{
+    ViewData["Title"] = "Classroom List";
+}
+
+<h2>Classroom List</h2>
+
+<p>
+    <a asp-action="Create" class="btn btn-success">+ Add New Classroom</a>
+</p>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Class Name</th>
+            <th>Teacher Name</th>
+            <th>Subject</th>
+            <th>Students</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var classroom in Model)
+        {
+            <tr>
+                <td>@classroom.Cname</td>
+                <td>@classroom.TidNavigation?.Tname</td>
+                <td>@classroom.TidNavigation?.Hicheel</td>
+                <td>
+                    @if (classroom.TStudents != null && classroom.TStudents.Any())
+                    {
+                        <ul>
+                            @foreach (var student in classroom.TStudents)
+                            {
+                                <li>@student.Sname</li>
+                            }
+                        </ul>
+                    }
+                    else
+                    {
+                        <span>No students</span>
+                    }
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\hicheel\\mssql\\lab3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9F8F6229-D43F-4C54-BFE5-E1340CFF0C07}|lab3\\lab3.csproj|d:\\hicheel\\mssql\\lab3\\lab3\\models\\degree.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F8F6229-D43F-4C54-BFE5-E1340CFF0C07}|lab3\\lab3.csproj|solutionrelative:lab3\\models\\degree.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F8F6229-D43F-4C54-BFE5-E1340CFF0C07}|lab3\\lab3.csproj|d:\\hicheel\\mssql\\lab3\\lab3\\models\\bagsh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F8F6229-D43F-4C54-BFE5-E1340CFF0C07}|lab3\\lab3.csproj|solutionrelative:lab3\\models\\bagsh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F8F6229-D43F-4C54-BFE5-E1340CFF0C07}|lab3\\lab3.csproj|d:\\hicheel\\mssql\\lab3\\lab3\\views\\bagshes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F8F6229-D43F-4C54-BFE5-E1340CFF0C07}|lab3\\lab3.csproj|solutionrelative:lab3\\views\\bagshes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F8F6229-D43F-4C54-BFE5-E1340CFF0C07}|lab3\\lab3.csproj|d:\\hicheel\\mssql\\lab3\\lab3\\views\\bagshes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F8F6229-D43F-4C54-BFE5-E1340CFF0C07}|lab3\\lab3.csproj|solutionrelative:lab3\\views\\bagshes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F8F6229-D43F-4C54-BFE5-E1340CFF0C07}|lab3\\lab3.csproj|d:\\hicheel\\mssql\\lab3\\lab3\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F8F6229-D43F-4C54-BFE5-E1340CFF0C07}|lab3\\lab3.csproj|solutionrelative:lab3\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F8F6229-D43F-4C54-BFE5-E1340CFF0C07}|lab3\\lab3.csproj|d:\\hicheel\\mssql\\lab3\\lab3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F8F6229-D43F-4C54-BFE5-E1340CFF0C07}|lab3\\lab3.csproj|solutionrelative:lab3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F8F6229-D43F-4C54-BFE5-E1340CFF0C07}|lab3\\lab3.csproj|d:\\hicheel\\mssql\\lab3\\lab3\\controllers\\bagshescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F8F6229-D43F-4C54-BFE5-E1340CFF0C07}|lab3\\lab3.csproj|solutionrelative:lab3\\controllers\\bagshescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F8F6229-D43F-4C54-BFE5-E1340CFF0C07}|lab3\\lab3.csproj|d:\\hicheel\\mssql\\lab3\\lab3\\controllers\\degreescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F8F6229-D43F-4C54-BFE5-E1340CFF0C07}|lab3\\lab3.csproj|solutionrelative:lab3\\controllers\\degreescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F8F6229-D43F-4C54-BFE5-E1340CFF0C07}|lab3\\lab3.csproj|d:\\hicheel\\mssql\\lab3\\lab3\\models\\myappcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F8F6229-D43F-4C54-BFE5-E1340CFF0C07}|lab3\\lab3.csproj|solutionrelative:lab3\\models\\myappcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\lab3\\lab3\\Views\\bagshes\\Index.cshtml",
+              "RelativeDocumentMoniker": "lab3\\Views\\bagshes\\Index.cshtml",
+              "ToolTip": "D:\\hicheel\\mssql\\lab3\\lab3\\Views\\bagshes\\Index.cshtml",
+              "RelativeToolTip": "lab3\\Views\\bagshes\\Index.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB8AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-14T07:46:11.19Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\lab3\\lab3\\Views\\bagshes\\Create.cshtml",
+              "RelativeDocumentMoniker": "lab3\\Views\\bagshes\\Create.cshtml",
+              "ToolTip": "D:\\hicheel\\mssql\\lab3\\lab3\\Views\\bagshes\\Create.cshtml",
+              "RelativeToolTip": "lab3\\Views\\bagshes\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-14T07:45:05.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "bagshesController.cs",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\lab3\\lab3\\Controllers\\bagshesController.cs",
+              "RelativeDocumentMoniker": "lab3\\Controllers\\bagshesController.cs",
+              "ToolTip": "D:\\hicheel\\mssql\\lab3\\lab3\\Controllers\\bagshesController.cs",
+              "RelativeToolTip": "lab3\\Controllers\\bagshesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T07:42:25.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "degreesController.cs",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\lab3\\lab3\\Controllers\\degreesController.cs",
+              "RelativeDocumentMoniker": "lab3\\Controllers\\degreesController.cs",
+              "ToolTip": "D:\\hicheel\\mssql\\lab3\\lab3\\Controllers\\degreesController.cs",
+              "RelativeToolTip": "lab3\\Controllers\\degreesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T07:41:33.814Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "degree.cs",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\lab3\\lab3\\Models\\degree.cs",
+              "RelativeDocumentMoniker": "lab3\\Models\\degree.cs",
+              "ToolTip": "D:\\hicheel\\mssql\\lab3\\lab3\\Models\\degree.cs",
+              "RelativeToolTip": "lab3\\Models\\degree.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T07:37:34.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MyAppContext.cs",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\lab3\\lab3\\Models\\MyAppContext.cs",
+              "RelativeDocumentMoniker": "lab3\\Models\\MyAppContext.cs",
+              "ToolTip": "D:\\hicheel\\mssql\\lab3\\lab3\\Models\\MyAppContext.cs",
+              "RelativeToolTip": "lab3\\Models\\MyAppContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T07:37:41.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\lab3\\lab3\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "lab3\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\hicheel\\mssql\\lab3\\lab3\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "lab3\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-14T07:34:18.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "bagsh.cs",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\lab3\\lab3\\Models\\bagsh.cs",
+              "RelativeDocumentMoniker": "lab3\\Models\\bagsh.cs",
+              "ToolTip": "D:\\hicheel\\mssql\\lab3\\lab3\\Models\\bagsh.cs",
+              "RelativeToolTip": "lab3\\Models\\bagsh.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T07:32:47.349Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\lab3\\lab3\\Program.cs",
+              "RelativeDocumentMoniker": "lab3\\Program.cs",
+              "ToolTip": "D:\\hicheel\\mssql\\lab3\\lab3\\Program.cs",
+              "RelativeToolTip": "lab3\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T07:42:28.242Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

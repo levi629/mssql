@@ -1,0 +1,407 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\hicheel\\mssql\\lab78\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4E07A132-C607-4AD9-8FF9-CAF2E581D4B0}|lab3\\lab3.csproj|d:\\hicheel\\mssql\\lab78\\lab3\\data\\appdbcontext.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E07A132-C607-4AD9-8FF9-CAF2E581D4B0}|lab3\\lab3.csproj|solutionrelative:lab3\\data\\appdbcontext.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E07A132-C607-4AD9-8FF9-CAF2E581D4B0}|lab3\\lab3.csproj|d:\\hicheel\\mssql\\lab78\\lab3\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4E07A132-C607-4AD9-8FF9-CAF2E581D4B0}|lab3\\lab3.csproj|solutionrelative:lab3\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E07A132-C607-4AD9-8FF9-CAF2E581D4B0}|lab3\\lab3.csproj|d:\\hicheel\\mssql\\lab78\\lab3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E07A132-C607-4AD9-8FF9-CAF2E581D4B0}|lab3\\lab3.csproj|solutionrelative:lab3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E07A132-C607-4AD9-8FF9-CAF2E581D4B0}|lab3\\lab3.csproj|d:\\hicheel\\mssql\\lab78\\lab3\\controllers\\moviecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E07A132-C607-4AD9-8FF9-CAF2E581D4B0}|lab3\\lab3.csproj|solutionrelative:lab3\\controllers\\moviecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E07A132-C607-4AD9-8FF9-CAF2E581D4B0}|lab3\\lab3.csproj|d:\\hicheel\\mssql\\lab78\\lab3\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E07A132-C607-4AD9-8FF9-CAF2E581D4B0}|lab3\\lab3.csproj|solutionrelative:lab3\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E07A132-C607-4AD9-8FF9-CAF2E581D4B0}|lab3\\lab3.csproj|d:\\hicheel\\mssql\\lab78\\lab3\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E07A132-C607-4AD9-8FF9-CAF2E581D4B0}|lab3\\lab3.csproj|solutionrelative:lab3\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E07A132-C607-4AD9-8FF9-CAF2E581D4B0}|lab3\\lab3.csproj|d:\\hicheel\\mssql\\lab78\\lab3\\views\\movie\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4E07A132-C607-4AD9-8FF9-CAF2E581D4B0}|lab3\\lab3.csproj|solutionrelative:lab3\\views\\movie\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E07A132-C607-4AD9-8FF9-CAF2E581D4B0}|lab3\\lab3.csproj|d:\\hicheel\\mssql\\lab78\\lab3\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4E07A132-C607-4AD9-8FF9-CAF2E581D4B0}|lab3\\lab3.csproj|solutionrelative:lab3\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E07A132-C607-4AD9-8FF9-CAF2E581D4B0}|lab3\\lab3.csproj|d:\\hicheel\\mssql\\lab78\\lab3\\views\\movie\\rating.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4E07A132-C607-4AD9-8FF9-CAF2E581D4B0}|lab3\\lab3.csproj|solutionrelative:lab3\\views\\movie\\rating.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E07A132-C607-4AD9-8FF9-CAF2E581D4B0}|lab3\\lab3.csproj|d:\\hicheel\\mssql\\lab78\\lab3\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E07A132-C607-4AD9-8FF9-CAF2E581D4B0}|lab3\\lab3.csproj|solutionrelative:lab3\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E07A132-C607-4AD9-8FF9-CAF2E581D4B0}|lab3\\lab3.csproj|d:\\hicheel\\mssql\\lab78\\lab3\\models\\moviecategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E07A132-C607-4AD9-8FF9-CAF2E581D4B0}|lab3\\lab3.csproj|solutionrelative:lab3\\models\\moviecategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E07A132-C607-4AD9-8FF9-CAF2E581D4B0}|lab3\\lab3.csproj|d:\\hicheel\\mssql\\lab78\\lab3\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E07A132-C607-4AD9-8FF9-CAF2E581D4B0}|lab3\\lab3.csproj|solutionrelative:lab3\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E07A132-C607-4AD9-8FF9-CAF2E581D4B0}|lab3\\lab3.csproj|d:\\hicheel\\mssql\\lab78\\lab3\\migrations\\20250410152806_initiak.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E07A132-C607-4AD9-8FF9-CAF2E581D4B0}|lab3\\lab3.csproj|solutionrelative:lab3\\migrations\\20250410152806_initiak.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E07A132-C607-4AD9-8FF9-CAF2E581D4B0}|lab3\\lab3.csproj|d:\\hicheel\\mssql\\lab78\\lab3\\views\\movie\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4E07A132-C607-4AD9-8FF9-CAF2E581D4B0}|lab3\\lab3.csproj|solutionrelative:lab3\\views\\movie\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E07A132-C607-4AD9-8FF9-CAF2E581D4B0}|lab3\\lab3.csproj|d:\\hicheel\\mssql\\lab78\\lab3\\views\\movie\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4E07A132-C607-4AD9-8FF9-CAF2E581D4B0}|lab3\\lab3.csproj|solutionrelative:lab3\\views\\movie\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E07A132-C607-4AD9-8FF9-CAF2E581D4B0}|lab3\\lab3.csproj|d:\\hicheel\\mssql\\lab78\\lab3\\views\\movie\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4E07A132-C607-4AD9-8FF9-CAF2E581D4B0}|lab3\\lab3.csproj|solutionrelative:lab3\\views\\movie\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E07A132-C607-4AD9-8FF9-CAF2E581D4B0}|lab3\\lab3.csproj|d:\\hicheel\\mssql\\lab78\\lab3\\views\\movie\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4E07A132-C607-4AD9-8FF9-CAF2E581D4B0}|lab3\\lab3.csproj|solutionrelative:lab3\\views\\movie\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E07A132-C607-4AD9-8FF9-CAF2E581D4B0}|lab3\\lab3.csproj|d:\\hicheel\\mssql\\lab78\\lab3\\views\\moviecategory\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4E07A132-C607-4AD9-8FF9-CAF2E581D4B0}|lab3\\lab3.csproj|solutionrelative:lab3\\views\\moviecategory\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E07A132-C607-4AD9-8FF9-CAF2E581D4B0}|lab3\\lab3.csproj|d:\\hicheel\\mssql\\lab78\\lab3\\views\\moviecategory\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4E07A132-C607-4AD9-8FF9-CAF2E581D4B0}|lab3\\lab3.csproj|solutionrelative:lab3\\views\\moviecategory\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E07A132-C607-4AD9-8FF9-CAF2E581D4B0}|lab3\\lab3.csproj|d:\\hicheel\\mssql\\lab78\\lab3\\views\\moviecategory\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4E07A132-C607-4AD9-8FF9-CAF2E581D4B0}|lab3\\lab3.csproj|solutionrelative:lab3\\views\\moviecategory\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E07A132-C607-4AD9-8FF9-CAF2E581D4B0}|lab3\\lab3.csproj|d:\\hicheel\\mssql\\lab78\\lab3\\views\\moviecategory\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4E07A132-C607-4AD9-8FF9-CAF2E581D4B0}|lab3\\lab3.csproj|solutionrelative:lab3\\views\\moviecategory\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E07A132-C607-4AD9-8FF9-CAF2E581D4B0}|lab3\\lab3.csproj|d:\\hicheel\\mssql\\lab78\\lab3\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4E07A132-C607-4AD9-8FF9-CAF2E581D4B0}|lab3\\lab3.csproj|solutionrelative:lab3\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E07A132-C607-4AD9-8FF9-CAF2E581D4B0}|lab3\\lab3.csproj|d:\\hicheel\\mssql\\lab78\\lab3\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4E07A132-C607-4AD9-8FF9-CAF2E581D4B0}|lab3\\lab3.csproj|solutionrelative:lab3\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E07A132-C607-4AD9-8FF9-CAF2E581D4B0}|lab3\\lab3.csproj|d:\\hicheel\\mssql\\lab78\\lab3\\lab3.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4E07A132-C607-4AD9-8FF9-CAF2E581D4B0}|lab3\\lab3.csproj|solutionrelative:lab3\\lab3.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\lab78\\lab3\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "lab3\\Controllers\\CategoryController.cs",
+              "ToolTip": "D:\\hicheel\\mssql\\lab78\\lab3\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "lab3\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAwwFIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-21T07:14:21.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MovieController.cs",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\lab78\\lab3\\Controllers\\MovieController.cs",
+              "RelativeDocumentMoniker": "lab3\\Controllers\\MovieController.cs",
+              "ToolTip": "D:\\hicheel\\mssql\\lab78\\lab3\\Controllers\\MovieController.cs",
+              "RelativeToolTip": "lab3\\Controllers\\MovieController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAADwvyUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-21T07:14:36.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\lab78\\lab3\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "lab3\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\hicheel\\mssql\\lab78\\lab3\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "lab3\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T05:41:17.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\lab78\\lab3\\Views\\Movie\\Index.cshtml",
+              "RelativeDocumentMoniker": "lab3\\Views\\Movie\\Index.cshtml",
+              "ToolTip": "D:\\hicheel\\mssql\\lab78\\lab3\\Views\\Movie\\Index.cshtml",
+              "RelativeToolTip": "lab3\\Views\\Movie\\Index.cshtml",
+              "ViewState": "AgIAACwAAAAAAAAAAAAmwE4AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-21T08:21:56.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\lab78\\lab3\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "lab3\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\hicheel\\mssql\\lab78\\lab3\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "lab3\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-14T07:21:33.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\lab78\\lab3\\Program.cs",
+              "RelativeDocumentMoniker": "lab3\\Program.cs",
+              "ToolTip": "D:\\hicheel\\mssql\\lab78\\lab3\\Program.cs",
+              "RelativeToolTip": "lab3\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T05:52:03.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\lab78\\lab3\\appsettings.json",
+              "RelativeDocumentMoniker": "lab3\\appsettings.json",
+              "ToolTip": "D:\\hicheel\\mssql\\lab78\\lab3\\appsettings.json",
+              "RelativeToolTip": "lab3\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-03-14T05:54:29.615Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppDbContext.cs.cs",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\lab78\\lab3\\Data\\AppDbContext.cs.cs",
+              "RelativeDocumentMoniker": "lab3\\Data\\AppDbContext.cs.cs",
+              "ToolTip": "D:\\hicheel\\mssql\\lab78\\lab3\\Data\\AppDbContext.cs.cs",
+              "RelativeToolTip": "lab3\\Data\\AppDbContext.cs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T05:44:44.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Moviecategory.cs",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\lab78\\lab3\\Models\\Moviecategory.cs",
+              "RelativeDocumentMoniker": "lab3\\Models\\Moviecategory.cs",
+              "ToolTip": "D:\\hicheel\\mssql\\lab78\\lab3\\Models\\Moviecategory.cs",
+              "RelativeToolTip": "lab3\\Models\\Moviecategory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-21T06:18:53.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Movie.cs",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\lab78\\lab3\\Models\\Movie.cs",
+              "RelativeDocumentMoniker": "lab3\\Models\\Movie.cs",
+              "ToolTip": "D:\\hicheel\\mssql\\lab78\\lab3\\Models\\Movie.cs",
+              "RelativeToolTip": "lab3\\Models\\Movie.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-21T06:19:05.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Rating.cshtml",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\lab78\\lab3\\Views\\Movie\\Rating.cshtml",
+              "RelativeDocumentMoniker": "lab3\\Views\\Movie\\Rating.cshtml",
+              "ToolTip": "D:\\hicheel\\mssql\\lab78\\lab3\\Views\\Movie\\Rating.cshtml",
+              "RelativeToolTip": "lab3\\Views\\Movie\\Rating.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-04T06:12:33.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\lab78\\lab3\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "lab3\\Models\\ErrorViewModel.cs",
+              "ToolTip": "D:\\hicheel\\mssql\\lab78\\lab3\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "lab3\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-21T07:12:41.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20250410152806_Initiak.cs",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\lab78\\lab3\\Migrations\\20250410152806_Initiak.cs",
+              "RelativeDocumentMoniker": "lab3\\Migrations\\20250410152806_Initiak.cs",
+              "ToolTip": "D:\\hicheel\\mssql\\lab78\\lab3\\Migrations\\20250410152806_Initiak.cs",
+              "RelativeToolTip": "lab3\\Migrations\\20250410152806_Initiak.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-10T15:28:07.393Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\lab78\\lab3\\Views\\Movie\\Create.cshtml",
+              "RelativeDocumentMoniker": "lab3\\Views\\Movie\\Create.cshtml",
+              "ToolTip": "D:\\hicheel\\mssql\\lab78\\lab3\\Views\\Movie\\Create.cshtml",
+              "RelativeToolTip": "lab3\\Views\\Movie\\Create.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-21T07:15:45.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\lab78\\lab3\\Views\\Movie\\Delete.cshtml",
+              "RelativeDocumentMoniker": "lab3\\Views\\Movie\\Delete.cshtml",
+              "ToolTip": "D:\\hicheel\\mssql\\lab78\\lab3\\Views\\Movie\\Delete.cshtml",
+              "RelativeToolTip": "lab3\\Views\\Movie\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-21T07:16:40.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\lab78\\lab3\\Views\\Movie\\Edit.cshtml",
+              "RelativeDocumentMoniker": "lab3\\Views\\Movie\\Edit.cshtml",
+              "ToolTip": "D:\\hicheel\\mssql\\lab78\\lab3\\Views\\Movie\\Edit.cshtml",
+              "RelativeToolTip": "lab3\\Views\\Movie\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-21T07:16:13.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\lab78\\lab3\\Views\\Movie\\Details.cshtml",
+              "RelativeDocumentMoniker": "lab3\\Views\\Movie\\Details.cshtml",
+              "ToolTip": "D:\\hicheel\\mssql\\lab78\\lab3\\Views\\Movie\\Details.cshtml",
+              "RelativeToolTip": "lab3\\Views\\Movie\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-21T08:27:17.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\lab78\\lab3\\Views\\MovieCategory\\Create.cshtml",
+              "RelativeDocumentMoniker": "lab3\\Views\\MovieCategory\\Create.cshtml",
+              "ToolTip": "D:\\hicheel\\mssql\\lab78\\lab3\\Views\\MovieCategory\\Create.cshtml",
+              "RelativeToolTip": "lab3\\Views\\MovieCategory\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-21T07:59:14.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\lab78\\lab3\\Views\\MovieCategory\\Delete.cshtml",
+              "RelativeDocumentMoniker": "lab3\\Views\\MovieCategory\\Delete.cshtml",
+              "ToolTip": "D:\\hicheel\\mssql\\lab78\\lab3\\Views\\MovieCategory\\Delete.cshtml",
+              "RelativeToolTip": "lab3\\Views\\MovieCategory\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-21T08:00:02.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\lab78\\lab3\\Views\\MovieCategory\\Index.cshtml",
+              "RelativeDocumentMoniker": "lab3\\Views\\MovieCategory\\Index.cshtml",
+              "ToolTip": "D:\\hicheel\\mssql\\lab78\\lab3\\Views\\MovieCategory\\Index.cshtml",
+              "RelativeToolTip": "lab3\\Views\\MovieCategory\\Index.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAuwBUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-21T07:58:43.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\lab78\\lab3\\Views\\MovieCategory\\Edit.cshtml",
+              "RelativeDocumentMoniker": "lab3\\Views\\MovieCategory\\Edit.cshtml",
+              "ToolTip": "D:\\hicheel\\mssql\\lab78\\lab3\\Views\\MovieCategory\\Edit.cshtml",
+              "RelativeToolTip": "lab3\\Views\\MovieCategory\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-21T07:57:30.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\lab78\\lab3\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "lab3\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "D:\\hicheel\\mssql\\lab78\\lab3\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "lab3\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-21T06:44:32.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\lab78\\lab3\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "lab3\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\hicheel\\mssql\\lab78\\lab3\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "lab3\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-21T06:44:25.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "lab3.csproj",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\lab78\\lab3\\lab3.csproj",
+              "RelativeDocumentMoniker": "lab3\\lab3.csproj",
+              "ToolTip": "D:\\hicheel\\mssql\\lab78\\lab3\\lab3.csproj",
+              "RelativeToolTip": "lab3\\lab3.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-03-14T05:43:20.719Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

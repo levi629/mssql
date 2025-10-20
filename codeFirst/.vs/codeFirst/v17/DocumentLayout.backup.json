@@ -1,0 +1,207 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\hicheel\\mssql\\codeFirst\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A02C67ED-FCD5-40D2-8AC6-9D6F7E81267B}|codeFirst\\codeFirst.csproj|d:\\hicheel\\mssql\\codefirst\\codefirst\\controllers\\teachercontroller1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A02C67ED-FCD5-40D2-8AC6-9D6F7E81267B}|codeFirst\\codeFirst.csproj|solutionrelative:codefirst\\controllers\\teachercontroller1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A02C67ED-FCD5-40D2-8AC6-9D6F7E81267B}|codeFirst\\codeFirst.csproj|d:\\hicheel\\mssql\\codefirst\\codefirst\\models\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A02C67ED-FCD5-40D2-8AC6-9D6F7E81267B}|codeFirst\\codeFirst.csproj|solutionrelative:codefirst\\models\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A02C67ED-FCD5-40D2-8AC6-9D6F7E81267B}|codeFirst\\codeFirst.csproj|d:\\hicheel\\mssql\\codefirst\\codefirst\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A02C67ED-FCD5-40D2-8AC6-9D6F7E81267B}|codeFirst\\codeFirst.csproj|solutionrelative:codefirst\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A02C67ED-FCD5-40D2-8AC6-9D6F7E81267B}|codeFirst\\codeFirst.csproj|d:\\hicheel\\mssql\\codefirst\\codefirst\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A02C67ED-FCD5-40D2-8AC6-9D6F7E81267B}|codeFirst\\codeFirst.csproj|solutionrelative:codefirst\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\hicheel\\mssql\\codeFirst\\codeFirst\\Migrations\\20250214080646_Initial Migration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:codeFirst\\Migrations\\20250214080646_Initial Migration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\hicheel\\mssql\\codeFirst\\codeFirst\\Migrations\\20250214080529_Initial Migration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:codeFirst\\Migrations\\20250214080529_Initial Migration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A02C67ED-FCD5-40D2-8AC6-9D6F7E81267B}|codeFirst\\codeFirst.csproj|d:\\hicheel\\mssql\\codefirst\\codefirst\\views\\teacher\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A02C67ED-FCD5-40D2-8AC6-9D6F7E81267B}|codeFirst\\codeFirst.csproj|solutionrelative:codefirst\\views\\teacher\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A02C67ED-FCD5-40D2-8AC6-9D6F7E81267B}|codeFirst\\codeFirst.csproj|d:\\hicheel\\mssql\\codefirst\\codefirst\\views\\teacher\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A02C67ED-FCD5-40D2-8AC6-9D6F7E81267B}|codeFirst\\codeFirst.csproj|solutionrelative:codefirst\\views\\teacher\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A02C67ED-FCD5-40D2-8AC6-9D6F7E81267B}|codeFirst\\codeFirst.csproj|d:\\hicheel\\mssql\\codefirst\\codefirst\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A02C67ED-FCD5-40D2-8AC6-9D6F7E81267B}|codeFirst\\codeFirst.csproj|solutionrelative:codefirst\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\hicheel\\mssql\\codeFirst\\codeFirst\\Migrations\\20250214073639_Initial Migration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:codeFirst\\Migrations\\20250214073639_Initial Migration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A02C67ED-FCD5-40D2-8AC6-9D6F7E81267B}|codeFirst\\codeFirst.csproj|d:\\hicheel\\mssql\\codefirst\\codefirst\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A02C67ED-FCD5-40D2-8AC6-9D6F7E81267B}|codeFirst\\codeFirst.csproj|solutionrelative:codefirst\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20250214080646_Initial Migration.cs",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\codeFirst\\codeFirst\\Migrations\\20250214080646_Initial Migration.cs",
+              "RelativeDocumentMoniker": "codeFirst\\Migrations\\20250214080646_Initial Migration.cs",
+              "ToolTip": "D:\\hicheel\\mssql\\codeFirst\\codeFirst\\Migrations\\20250214080646_Initial Migration.cs",
+              "RelativeToolTip": "codeFirst\\Migrations\\20250214080646_Initial Migration.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwBAAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-14T08:06:46.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20250214080529_Initial Migration.cs",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\codeFirst\\codeFirst\\Migrations\\20250214080529_Initial Migration.cs",
+              "RelativeDocumentMoniker": "codeFirst\\Migrations\\20250214080529_Initial Migration.cs",
+              "ToolTip": "D:\\hicheel\\mssql\\codeFirst\\codeFirst\\Migrations\\20250214080529_Initial Migration.cs",
+              "RelativeToolTip": "codeFirst\\Migrations\\20250214080529_Initial Migration.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-14T08:05:29.603Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\codeFirst\\codeFirst\\appsettings.json",
+              "RelativeDocumentMoniker": "codeFirst\\appsettings.json",
+              "ToolTip": "D:\\hicheel\\mssql\\codeFirst\\codeFirst\\appsettings.json*",
+              "RelativeToolTip": "codeFirst\\appsettings.json*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-02-14T07:17:37.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\codeFirst\\codeFirst\\Program.cs",
+              "RelativeDocumentMoniker": "codeFirst\\Program.cs",
+              "ToolTip": "D:\\hicheel\\mssql\\codeFirst\\codeFirst\\Program.cs",
+              "RelativeToolTip": "codeFirst\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-14T07:17:28.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Teacher.cs",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\codeFirst\\codeFirst\\Models\\Teacher.cs",
+              "RelativeDocumentMoniker": "codeFirst\\Models\\Teacher.cs",
+              "ToolTip": "D:\\hicheel\\mssql\\codeFirst\\codeFirst\\Models\\Teacher.cs",
+              "RelativeToolTip": "codeFirst\\Models\\Teacher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-14T07:12:03.108Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TeacherController1.cs",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\codeFirst\\codeFirst\\Controllers\\TeacherController1.cs",
+              "RelativeDocumentMoniker": "codeFirst\\Controllers\\TeacherController1.cs",
+              "ToolTip": "D:\\hicheel\\mssql\\codeFirst\\codeFirst\\Controllers\\TeacherController1.cs",
+              "RelativeToolTip": "codeFirst\\Controllers\\TeacherController1.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-14T07:49:11.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\codeFirst\\codeFirst\\Views\\Teacher\\Index.cshtml",
+              "RelativeDocumentMoniker": "codeFirst\\Views\\Teacher\\Index.cshtml",
+              "ToolTip": "D:\\hicheel\\mssql\\codeFirst\\codeFirst\\Views\\Teacher\\Index.cshtml",
+              "RelativeToolTip": "codeFirst\\Views\\Teacher\\Index.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-14T08:00:19.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\codeFirst\\codeFirst\\Views\\Teacher\\Create.cshtml",
+              "RelativeDocumentMoniker": "codeFirst\\Views\\Teacher\\Create.cshtml",
+              "ToolTip": "D:\\hicheel\\mssql\\codeFirst\\codeFirst\\Views\\Teacher\\Create.cshtml",
+              "RelativeToolTip": "codeFirst\\Views\\Teacher\\Create.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABsAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-14T08:01:20.504Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\codeFirst\\codeFirst\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "codeFirst\\Models\\Student.cs",
+              "ToolTip": "D:\\hicheel\\mssql\\codeFirst\\codeFirst\\Models\\Student.cs",
+              "RelativeToolTip": "codeFirst\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-14T07:13:17.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20250214073639_Initial Migration.cs",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\codeFirst\\codeFirst\\Migrations\\20250214073639_Initial Migration.cs",
+              "RelativeDocumentMoniker": "codeFirst\\Migrations\\20250214073639_Initial Migration.cs",
+              "ToolTip": "D:\\hicheel\\mssql\\codeFirst\\codeFirst\\Migrations\\20250214073639_Initial Migration.cs",
+              "RelativeToolTip": "codeFirst\\Migrations\\20250214073639_Initial Migration.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAB8AAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-14T07:36:40.14Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\codeFirst\\codeFirst\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "codeFirst\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\hicheel\\mssql\\codeFirst\\codeFirst\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "codeFirst\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-14T07:15:42.656Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

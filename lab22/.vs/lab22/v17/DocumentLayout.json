@@ -1,0 +1,166 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\hicheel\\mssql\\lab22\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DC558F40-DED8-43B3-B8AC-BF2EB5CBFA4F}|lab22\\lab22.csproj|d:\\hicheel\\mssql\\lab22\\lab22\\models\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC558F40-DED8-43B3-B8AC-BF2EB5CBFA4F}|lab22\\lab22.csproj|solutionrelative:lab22\\models\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC558F40-DED8-43B3-B8AC-BF2EB5CBFA4F}|lab22\\lab22.csproj|d:\\hicheel\\mssql\\lab22\\lab22\\models\\branch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC558F40-DED8-43B3-B8AC-BF2EB5CBFA4F}|lab22\\lab22.csproj|solutionrelative:lab22\\models\\branch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC558F40-DED8-43B3-B8AC-BF2EB5CBFA4F}|lab22\\lab22.csproj|d:\\hicheel\\mssql\\lab22\\lab22\\views\\workers\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DC558F40-DED8-43B3-B8AC-BF2EB5CBFA4F}|lab22\\lab22.csproj|solutionrelative:lab22\\views\\workers\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC558F40-DED8-43B3-B8AC-BF2EB5CBFA4F}|lab22\\lab22.csproj|d:\\hicheel\\mssql\\lab22\\lab22\\controllers\\workerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC558F40-DED8-43B3-B8AC-BF2EB5CBFA4F}|lab22\\lab22.csproj|solutionrelative:lab22\\controllers\\workerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC558F40-DED8-43B3-B8AC-BF2EB5CBFA4F}|lab22\\lab22.csproj|d:\\hicheel\\mssql\\lab22\\lab22\\views\\workers\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DC558F40-DED8-43B3-B8AC-BF2EB5CBFA4F}|lab22\\lab22.csproj|solutionrelative:lab22\\views\\workers\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC558F40-DED8-43B3-B8AC-BF2EB5CBFA4F}|lab22\\lab22.csproj|d:\\hicheel\\mssql\\lab22\\lab22\\controllers\\branchescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC558F40-DED8-43B3-B8AC-BF2EB5CBFA4F}|lab22\\lab22.csproj|solutionrelative:lab22\\controllers\\branchescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC558F40-DED8-43B3-B8AC-BF2EB5CBFA4F}|lab22\\lab22.csproj|d:\\hicheel\\mssql\\lab22\\lab22\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC558F40-DED8-43B3-B8AC-BF2EB5CBFA4F}|lab22\\lab22.csproj|solutionrelative:lab22\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC558F40-DED8-43B3-B8AC-BF2EB5CBFA4F}|lab22\\lab22.csproj|d:\\hicheel\\mssql\\lab22\\lab22\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DC558F40-DED8-43B3-B8AC-BF2EB5CBFA4F}|lab22\\lab22.csproj|solutionrelative:lab22\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC558F40-DED8-43B3-B8AC-BF2EB5CBFA4F}|lab22\\lab22.csproj|d:\\hicheel\\mssql\\lab22\\lab22\\models\\lab2context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC558F40-DED8-43B3-B8AC-BF2EB5CBFA4F}|lab22\\lab22.csproj|solutionrelative:lab22\\models\\lab2context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Branch.cs",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\lab22\\lab22\\Models\\Branch.cs",
+              "RelativeDocumentMoniker": "lab22\\Models\\Branch.cs",
+              "ToolTip": "D:\\hicheel\\mssql\\lab22\\lab22\\Models\\Branch.cs",
+              "RelativeToolTip": "lab22\\Models\\Branch.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T07:27:55.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\lab22\\lab22\\Views\\Workers\\Index.cshtml",
+              "RelativeDocumentMoniker": "lab22\\Views\\Workers\\Index.cshtml",
+              "ToolTip": "D:\\hicheel\\mssql\\lab22\\lab22\\Views\\Workers\\Index.cshtml",
+              "RelativeToolTip": "lab22\\Views\\Workers\\Index.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB8AAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-14T06:12:18.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Worker.cs",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\lab22\\lab22\\Models\\Worker.cs",
+              "RelativeDocumentMoniker": "lab22\\Models\\Worker.cs",
+              "ToolTip": "D:\\hicheel\\mssql\\lab22\\lab22\\Models\\Worker.cs",
+              "RelativeToolTip": "lab22\\Models\\Worker.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T06:11:07.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\lab22\\lab22\\Views\\Workers\\Create.cshtml",
+              "RelativeDocumentMoniker": "lab22\\Views\\Workers\\Create.cshtml",
+              "ToolTip": "D:\\hicheel\\mssql\\lab22\\lab22\\Views\\Workers\\Create.cshtml",
+              "RelativeToolTip": "lab22\\Views\\Workers\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-14T06:10:19.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WorkersController.cs",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\lab22\\lab22\\Controllers\\WorkersController.cs",
+              "RelativeDocumentMoniker": "lab22\\Controllers\\WorkersController.cs",
+              "ToolTip": "D:\\hicheel\\mssql\\lab22\\lab22\\Controllers\\WorkersController.cs",
+              "RelativeToolTip": "lab22\\Controllers\\WorkersController.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAowEwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T05:56:50.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BranchesController.cs",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\lab22\\lab22\\Controllers\\BranchesController.cs",
+              "RelativeDocumentMoniker": "lab22\\Controllers\\BranchesController.cs",
+              "ToolTip": "D:\\hicheel\\mssql\\lab22\\lab22\\Controllers\\BranchesController.cs",
+              "RelativeToolTip": "lab22\\Controllers\\BranchesController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T05:51:36.719Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\lab22\\lab22\\Program.cs",
+              "RelativeDocumentMoniker": "lab22\\Program.cs",
+              "ToolTip": "D:\\hicheel\\mssql\\lab22\\lab22\\Program.cs",
+              "RelativeToolTip": "lab22\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T05:47:10.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\lab22\\lab22\\appsettings.json",
+              "RelativeDocumentMoniker": "lab22\\appsettings.json",
+              "ToolTip": "D:\\hicheel\\mssql\\lab22\\lab22\\appsettings.json",
+              "RelativeToolTip": "lab22\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-03-14T05:45:56.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Lab2Context.cs",
+              "DocumentMoniker": "D:\\hicheel\\mssql\\lab22\\lab22\\Models\\Lab2Context.cs",
+              "RelativeDocumentMoniker": "lab22\\Models\\Lab2Context.cs",
+              "ToolTip": "D:\\hicheel\\mssql\\lab22\\lab22\\Models\\Lab2Context.cs",
+              "RelativeToolTip": "lab22\\Models\\Lab2Context.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T05:44:47.769Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

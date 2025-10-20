@@ -1,0 +1,33 @@
+﻿@model lab3.Models.Movie
+
+@{
+    ViewData["Title"] = "Delete Movie";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h1>Delete Movie</h1>
+
+<h3>Are you sure you want to delete this movie?</h3>
+
+<div>
+    <h4>@Model.Mname</h4>
+    <div>
+        <strong>Rating:</strong> @Model.Mpoint
+    </div>
+    <div>
+        <strong>Category:</strong> @Model.MovieCategory?.CatName
+    </div>
+</div>
+
+<form asp-action="Delete" method="post">
+    <div class="form-group">
+        <input type="submit" value="Delete" class="btn btn-danger" />
+        <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+    </div>
+</form>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

@@ -1,0 +1,21 @@
+﻿@model lab3.Models.Movie
+
+@{
+    ViewData["Title"] = "Movie Details";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h1>Movie Details</h1>
+
+<div>
+    <h4>@Model.Mname</h4>
+    <div>
+        <strong>Rating:</strong> @Model.Mpoint
+    </div>
+    <div>
+        <strong>Category:</strong> @Model.MovieCategory?.CatName
+    </div>
+    <div>
+        <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+    </div>
+</div>
